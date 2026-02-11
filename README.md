@@ -1,2 +1,24 @@
-# lumbini-city-college-website
-The Lumbini City College Official Website was designed and developed as a complete digital platform to enhance the institution’s online presence, communication efficiency, and administrative usability. The project was executed independently from initial requirement gathering to final deployment and maintenance.
+# Lumbini City College – Official Website
+
+## Project Duration
+August 2023 – January 2025
+
+## Role
+Independent Web Developer
+
+## Project Scope
+End-to-end development and deployment of the official college website including:
+
+- Requirement analysis
+- UI/UX design
+- Frontend & backend development
+- Hosting & DNS configuration
+- SEO optimization
+- Staff training & documentation
+
+## Technologies
+HTML5, CSS3, JavaScript, Bootstrap, PHP, Git, cPanel
+
+## Note
+This repository is shared for professional portfolio purposes.
+Sensitive credentials and database configurations have been removed for security.
