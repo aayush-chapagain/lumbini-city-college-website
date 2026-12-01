@@ -11,7 +11,12 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-red)
 
-![Lumbini City College homepage](docs/screenshots/homepage.png)
+[![Website](https://img.shields.io/badge/Website-aayushchapagain.com-0F1E35)](https://aayushchapagain.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-aayushchapagain-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aayushchapagain/)
+[![GitHub](https://img.shields.io/badge/GitHub-aayush--chapagain-181717?logo=github&logoColor=white)](https://github.com/aayush-chapagain)
+[![YouTube](https://img.shields.io/badge/YouTube-@yt.aayushchapagain-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@yt.aayushchapagain)
+
+![Lumbini City College homepage](docs/screenshots/homepage.jpg)
 
 </div>
 
@@ -44,6 +49,33 @@ I built the website and kept it running as a part-time web developer while study
 - **Photo gallery** of campus life and events, and a video background on the homepage
 - **Hosting, domain and DNS configuration**, and management of production deployments
 - **Two years of ongoing maintenance**: content updates, page changes and new feature requests from the college
+
+## Screenshots
+
+Screenshots of the live website, taken while it was in production.
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/home-intro.png" alt="Homepage introduction"><br><sub><b>Homepage</b>: college introduction</sub></td>
+    <td width="50%"><img src="docs/screenshots/home-programs.jpg" alt="Homepage programme and admission cards"><br><sub><b>Homepage</b>: programmes and admissions</sub></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/about.jpg" alt="About Us page"><br><sub><b>About Us</b>: college history</sub></td>
+    <td><img src="docs/screenshots/programs.jpg" alt="Programs page"><br><sub><b>Programs</b>: BSc CSIT, BCA and BIM</sub></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/bsc-csit.png" alt="BSc CSIT programme page"><br><sub><b>BSc CSIT</b>: programme details and coordinator</sub></td>
+    <td><img src="docs/screenshots/bsc-csit-cta.png" alt="BSc CSIT apply and brochure section"><br><sub><b>BSc CSIT</b>: apply and brochure download</sub></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/admission-process.jpg" alt="Admission Process page"><br><sub><b>Admission Process</b>: how to apply</sub></td>
+    <td><img src="docs/screenshots/application-steps.png" alt="Six-step application process"><br><sub><b>Admission Process</b>: six-step application guide</sub></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/resources.jpg" alt="Resources page"><br><sub><b>Resources</b>: downloadable PDFs</sub></td>
+    <td><img src="docs/screenshots/footer.png" alt="Site footer"><br><sub><b>Footer</b>: contact details, links and developer credit</sub></td>
+  </tr>
+</table>
 
 ## Pages
 
@@ -119,7 +151,20 @@ The Lumbini City College name, logo, photographs and written content belong to *
 
 **Aayush Chapagain**: Network & System Administrator
 
-- Website: [aayushchapagain.com](https://aayushchapagain.com)
-- LinkedIn: [in/aayushchapagain](https://www.linkedin.com/in/aayushchapagain/)
-- GitHub: [@aayush-chapagain](https://github.com/aayush-chapagain)
-- Email: smtp.aayush@gmail.com
+Designed, developed and maintained this website from August 2023 to July 2025. The live site carried the credit *"Developed by Aayush Chapagain"* in its footer throughout that time.
+
+| | |
+|---|---|
+| **Website** | [aayushchapagain.com](https://aayushchapagain.com) |
+| **LinkedIn** | [linkedin.com/in/aayushchapagain](https://www.linkedin.com/in/aayushchapagain/) |
+| **GitHub** | [github.com/aayush-chapagain](https://github.com/aayush-chapagain) |
+| **YouTube** | [@yt.aayushchapagain](https://www.youtube.com/@yt.aayushchapagain) |
+| **Instagram** | [@insta.aayushchapagain](https://www.instagram.com/insta.aayushchapagain/) |
+| **Facebook** | [facebook.aayushchapagain](https://www.facebook.com/facebook.aayushchapagain) |
+| **Email** | [smtp.aayush@gmail.com](mailto:smtp.aayush@gmail.com) |
+
+For permission to use any part of this repository, or for web development enquiries, please get in touch by email.
+
+---
+
+<div align="center"><sub>© 2023–2025 Aayush Chapagain · All rights reserved · Built for Lumbini City College, Butwal, Nepal</sub></div>
